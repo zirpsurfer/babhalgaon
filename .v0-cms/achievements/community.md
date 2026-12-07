@@ -1,9 +1,9 @@
 ---
-name: Villager name
-nameMr: ग्रामस्थाचे नाव
-category: Community service
-categoryMr: समाजसेवा
-achievement: Add a verified story of a villager's contribution to the community here.
-achievementMr: समाजासाठी ग्रामस्थांनी दिलेल्या प्रेरणादायी योगदानाची माहिती येथे जोडा.
+name: Aditya Jadhav
+nameMr: आदित्य जाधव
+category: Defence
+categoryMr: संरक्षण सेवा
+achievement: Selected for admission to the National Defence Academy, beginning a journey of service to the nation.
+achievementMr: राष्ट्रीय संरक्षण प्रबोधिनीत प्रवेशासाठी निवड होऊन देशसेवेच्या प्रवासाची सुरुवात.
 illustrative: true
 ---

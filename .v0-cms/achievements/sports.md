@@ -1,9 +1,9 @@
 ---
-name: Villager name
-nameMr: ग्रामस्थाचे नाव
-category: Sports
-categoryMr: क्रीडा
-achievement: Add a verified story of a villager's sporting achievement here.
-achievementMr: क्रीडा क्षेत्रातील ग्रामस्थांच्या उल्लेखनीय कामगिरीची माहिती येथे जोडा.
+name: Rohan Deshmukh
+nameMr: रोहन देशमुख
+category: JEE Advanced
+categoryMr: जेईई अॅडव्हान्स्ड
+achievement: Secured an all-India rank of 4,560 in JEE Advanced through dedication and hard work.
+achievementMr: अथक मेहनतीने जेईई अॅडव्हान्स्ड परीक्षेत अखिल भारतीय स्तरावर ४,५६० वा क्रमांक मिळवला.
 illustrative: true
 ---

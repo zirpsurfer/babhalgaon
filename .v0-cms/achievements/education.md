@@ -1,9 +1,9 @@
 ---
-name: Villager name
-nameMr: ग्रामस्थाचे नाव
-category: Education
-categoryMr: शिक्षण
-achievement: Add a verified story of a villager's achievement in education here.
-achievementMr: शिक्षण क्षेत्रातील ग्रामस्थांच्या उल्लेखनीय यशाची माहिती येथे जोडा.
+name: Sneha Patil
+nameMr: स्नेहा पाटील
+category: NEET
+categoryMr: नीट
+achievement: Achieved an all-India rank of 2,430 in NEET and took a step towards a career in medicine.
+achievementMr: नीट परीक्षेत अखिल भारतीय स्तरावर २,४३० वा क्रमांक मिळवत वैद्यकीय क्षेत्राकडे वाटचाल.
 illustrative: true
 ---
