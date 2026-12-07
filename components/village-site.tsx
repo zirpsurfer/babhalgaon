@@ -1,13 +1,13 @@
 'use client'
 
 import Link from 'next/link'
-import { createContext, useContext, useState } from 'react'
+import { createContext, useContext, useEffect, useState } from 'react'
 import { ArrowRight, ChevronDown, Globe2, Landmark, Leaf, Menu, X } from 'lucide-react'
 import { HomeContent, InnerContent, type VillageContent } from './village-content'
 
 type Language = 'mr' | 'en'
 const LanguageContext = createContext<{ lang: Language; setLang: (lang: Language) => void }>({ lang: 'mr', setLang: () => {} })
-export function LanguageProvider({ children }: { children: React.ReactNode }) { const [lang, setLang] = useState<Language>('mr'); return <LanguageContext.Provider value={{ lang, setLang }}>{children}</LanguageContext.Provider> }
+export function LanguageProvider({ children }: { children: React.ReactNode }) { const [lang, setLang] = useState<Language>('mr'); useEffect(() => { document.documentElement.lang = lang }, [lang]); return <LanguageContext.Provider value={{ lang, setLang }}>{children}</LanguageContext.Provider> }
 export function useLanguage() { return useContext(LanguageContext) }
 export function useCopy() { const { lang } = useLanguage(); return (mr: string, en: string) => lang === 'mr' ? mr : en }
 
