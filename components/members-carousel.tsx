@@ -20,8 +20,8 @@ export function MembersCarousel({ members }: { members: Member[] }) {
     </div>
     <div className="member-slide" aria-live="polite" aria-atomic="true">
       <div className="member-photo"><img src={member.image} alt={member.illustrative ? t('प्रातिनिधिक चित्र, प्रत्यक्ष छायाचित्र नाही', 'Illustrative image, not an actual photograph') : t(member.nameMr, member.name)}/></div>
-      <div className="member-copy"><span className="member-role">{t(member.roleMr, member.role)}</span><h3>{t(member.nameMr, member.name)}</h3><p>{member.illustrative ? t('प्रातिनिधिक चित्र — प्रत्यक्ष छायाचित्र नाही.', 'Illustrative image — not an actual photograph.') : t('ग्रामपंचायत बाभळगाव', 'Gram Panchayat Babhalgaon')}</p></div>
+      <div className="member-copy"><span className="member-role">{t(member.roleMr, member.role)}</span><h3>{t(member.nameMr, member.name)}</h3><p>{member.illustrative ? t('प्रातिनिधिक चित्र — प्रत्यक्ष छायाचित्र नाही.', 'Illustrative image — not an actual photograph.') : t('ग्रामपंचायत बाभळगांव', 'Gram Panchayat Babhalgaon')}</p></div>
     </div>
-    <p className="member-note">{t('इतर सदस्यांची माहिती आणि खरी छायाचित्रे उपलब्ध झाल्यावर जोडता येतील.', 'Other members’ details and actual photographs can be added when available.')}</p>
+    <p className="member-note">{t('इतर सदस्यांची माहिती आणि छायाचित्रे उपलब्ध झाल्यावर जोडता येतील.', 'Other members’ details and photographs can be added when available.')}</p>
   </section>
 }

@@ -1,10 +1,10 @@
 ---
-name: Sneha Patil
-nameMr: स्नेहा पाटील
-category: NEET
-categoryMr: नीट
-achievement: Achieved an all-India rank of 2,430 in NEET and took a step towards a career in medicine.
-achievementMr: नीट परीक्षेत अखिल भारतीय स्तरावर २,४३० वा क्रमांक मिळवत वैद्यकीय क्षेत्राकडे वाटचाल.
-image: /achievement-sneha.png
-illustrative: true
+name: Honouring our students
+nameMr: विद्यार्थी गौरव
+category: Education
+categoryMr: शिक्षण
+achievement: Felicitating a student at the village primary school.
+achievementMr: गावातील प्राथमिक शाळेत विद्यार्थिनीचा सत्कार.
+image: /photos/student-honour.jpg
+illustrative: false
 ---
