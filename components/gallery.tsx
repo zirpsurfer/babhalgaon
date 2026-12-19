@@ -5,20 +5,20 @@ import { useCopy } from './village-site'
 // [file in /public/photos, Marathi caption, English caption]
 export type Shot = [string, string, string]
 
-const yatra: [string, string] = ['श्री मेसाई देवस्थान यात्रा महोत्सव', 'Shri Messai Devasthan Yatra festival']
+const yatra: [string, string] = ['श्री मेसाई देवस्थान यात्रा महोत्सव', 'Shri Mesai Devasthan Yatra festival']
 const navratri: [string, string] = ['नवरात्र महोत्सव', 'Navratri festival']
 const garden: [string, string] = ['परसबाग: जि.प. प्राथमिक शाळा, बाभळगांव', 'Kitchen garden: Z.P. Primary School, Babhalgaon']
 const yoga: [string, string] = ['योग दिवस', 'Yoga Day']
 
 export const templeShots: Shot[] = [
-  ['messai-temple', 'श्री मेसाई देवस्थान', 'Shri Messai Devasthan'],
-  ['messai-devi', 'श्री मेसाई देवी', 'Shri Messai Devi'],
+  ['messai-temple', 'श्री मेसाई देवस्थान', 'Shri Mesai Devasthan'],
+  ['messai-devi', 'श्री मेसाई देवी', 'Shri Mesai Devi'],
 ]
 
 export const galleryGroups: { mr: string; en: string; shots: Shot[] }[] = [
-  { mr: 'श्री मेसाई देवस्थान व उत्सव', en: 'Messai Devasthan and festivals', shots: [
+  { mr: 'श्री मेसाई देवस्थान व उत्सव', en: 'Mesai Devasthan and festivals', shots: [
     ...templeShots,
-    ['temple-paintings', 'मंदिरातील देवी चित्रे', 'Goddess paintings at the temple'],
+    ['temple-paintings', 'मंदिरातील देवीची चित्रे', 'Goddess paintings at the temple'],
     ['yatra-palkhi', ...yatra],
     ['yatra-performer', ...yatra],
     ['yatra-costumes', ...yatra],
@@ -89,9 +89,9 @@ export function Photo({ file, caption }: { file: string; caption: string }) {
 export function Temple() {
   const t = useCopy()
   return <div className="temple">
-    <div className="eyebrow">SHRI MESSAI DEVASTHAN</div>
-    <h2>{t('श्री मेसाई देवस्थान', 'Shri Messai Devasthan')}</h2>
-    <p>{t('श्री मेसाई देवस्थान हे धाराशिव जिल्ह्यातील राज्य शासनाचा “क” वर्ग दर्जा प्राप्त पर्यटन स्थळ आहे.', 'Shri Messai Devasthan is a tourist site in Dharashiv district with “C” class status from the State Government.')}</p>
+    <div className="eyebrow">SHRI MESAI DEVASTHAN</div>
+    <h2>{t('श्री मेसाई देवस्थान', 'Shri Mesai Devasthan')}</h2>
+    <p>{t('श्री मेसाई देवस्थान हे धाराशिव जिल्ह्यातील राज्य शासनाचा “क” वर्ग दर्जा प्राप्त पर्यटन स्थळ आहे.', 'Shri Mesai Devasthan is a tourist site in Dharashiv district with “C” class status from the State Government.')}</p>
     <div className="photo-pair temple-pair">{templeShots.map(([file, mr, en]) => <Photo key={file} file={file} caption={t(mr, en)}/>)}</div>
   </div>
 }
